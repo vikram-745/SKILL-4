@@ -1,4 +1,4 @@
-package com.vathsav.spring;
+package com.vikram.spring;
 
 import org.hibernate.Session;
 import org.hibernate.SessionFactory;

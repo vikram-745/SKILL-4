@@ -7,9 +7,9 @@ http://www.springframework.org/schema/beans/spring-beans.xsd">
 
 <bean id="dataSource" class="org.springframework.jdbc.datasource.DriverManagerDataSource">
 <property name="driverClassName" value="com.mysql.cj.jdbc.Driver"/>
-<property name="url" value="jdbc:mysql://localhost:3306/studentdb"/>
+<property name="url" value="jdbc:mysql://localhost:3306/sec20"/>
 <property name="username" value="root"/>
-<property name="password" value="Srivathsav@27"/>
+<property name="password" value="Vikram@745"/>
 </bean>
 
 <bean id="sessionFactory" class="org.springframework.orm.hibernate5.LocalSessionFactoryBean">
@@ -18,7 +18,7 @@ http://www.springframework.org/schema/beans/spring-beans.xsd">
 
 <property name="annotatedClasses">
 <list>
-<value>com.vathsav.spring.Student</value>
+<value>com.vikram.spring.Student</value>
 </list>
 </property>
 
@@ -32,9 +32,9 @@ http://www.springframework.org/schema/beans/spring-beans.xsd">
 
 </bean>
 
-<bean id="student" class="com.vathsav.spring.Student">
+<bean id="student" class="com.vikram.spring.Student">
 <constructor-arg value="101"/>
-<constructor-arg value="Vathsav"/>
+<constructor-arg value="Vikram"/>
 <constructor-arg value="CSE"/>
 <constructor-arg value="2"/>
 </bean>
